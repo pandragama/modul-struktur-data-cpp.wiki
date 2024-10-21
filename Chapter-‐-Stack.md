@@ -1,4 +1,4 @@
-# **Stack**
+# **Implementasi Stack dalam C++**
 
 ## **Pengantar**
 

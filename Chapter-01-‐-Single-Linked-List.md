@@ -291,3 +291,8 @@ int main()
 }
 
 ```
+
+**[REMINDER]** Perintah untuk mengompilasi dan menjalankan kode program:
+```
+g++ main.cpp SLL.cpp -o main && ./main
+```

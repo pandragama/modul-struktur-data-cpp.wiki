@@ -51,7 +51,7 @@ bool isPalindrome(const string &str, stack &S);
 1. **`#define`**: Macro `Top(S)` dan `info(S)` didefinisikan untuk memudahkan akses ke `top` dan array `info` pada struct stack.
 2. **`MAXSTACK`**: Menentukan ukuran maksimum stack.
 3. **`struct stack`**: Mendefinisikan stack dengan array `info` dan variabel `top`.
-4. Fungsi-fungsi seperti **push, pop, isEmpty, isFull** adalah operasi dasar stack yang akan diimplementasikan dalam file `.cpp`.
+4. Fungsi-fungsi seperti **push, pop, isEmpty, isFull** adalah operasi dasar stack yang akan diimplementasikan dalam file `stack_char.cpp`.
 
 ---
 

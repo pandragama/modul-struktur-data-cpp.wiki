@@ -311,5 +311,5 @@ int main()
 
 **[REMINDER]** Perintah untuk mengompilasi dan menjalankan kode program:
 ```
-g++ main.cpp stack_char.cpp -o main && ./main
+g++ main.cpp DLL.cpp -o main && ./main
 ```

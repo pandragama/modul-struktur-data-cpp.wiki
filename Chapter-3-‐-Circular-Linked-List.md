@@ -247,7 +247,6 @@ int main() {
     return 0;
 }
 ```
-- **Penjelasan**: Program utama ini mendemonstrasikan cara menambahkan beberapa lagu ke dalam playlist dan menampilkannya menggunakan CSLL.
 
 ---
 

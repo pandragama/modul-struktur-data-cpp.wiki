@@ -9,6 +9,9 @@ Multi Linked List adalah struktur data yang memperluas konsep Linked List dengan
 - **List Jadwal**: Berisi data jadwal penerbangan.
 - Hubungan antara penumpang dan jadwal dibuat melalui pointer dari penumpang ke jadwal yang dipilih.
 
+**ILustrasi:**
+![enter image description here](https://github.com/pandragama/modul-struktur-data-cpp/blob/main/images/ilustrasi-multi-linked-list-one-to-many.png?raw=true)
+
 ---
 
 ## Studi Kasus: Sistem Jadwal Penerbangan dan Penumpang**

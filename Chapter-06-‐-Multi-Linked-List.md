@@ -9,7 +9,7 @@ Multi Linked List adalah struktur data yang memperluas konsep Linked List dengan
 - **List Jadwal**: Berisi data jadwal penerbangan.
 - Hubungan antara penumpang dan jadwal dibuat melalui pointer dari penumpang ke jadwal yang dipilih.
 
-**ILustrasi:**
+**Ilustrasi:**
 ![enter image description here](https://github.com/pandragama/modul-struktur-data-cpp/blob/main/images/ilustrasi-multi-linked-list-one-to-many.png?raw=true)
 
 ---
@@ -682,7 +682,7 @@ g++ main.cpp flight.cpp -o main && ./main
 ---
 
 ## **Latihan**
-1. Tambahkan fitur untuk menghapus data jadwal menggunakan prosedur `deleteFirstJ` yang sudah dideklarasikan sebelumnya, namun belum diimplementasikan. Prosedur ini digunakan untuk menghapus jadwal penerbangan pertama dalam list. Setelah itu tampilkan seluruh isi list jadwal penerbangan dan data penumpang untuk mengetahui dampaknya.
+1. Tambahkan fitur untuk menghapus data jadwal menggunakan prosedur `deleteFirstJ` yang sudah dideklarasikan sebelumnya, namun belum diimplementasikan. Prosedur ini digunakan untuk menghapus jadwal penerbangan pertama dalam list. Setelah itu, tampilkan seluruh isi list `jadwal penerbangan` dan `data penumpang` untuk mengetahui dampaknya.
 ```cpp
 void deleteFirstJ(listJadwal &LJ, adr_jadwalP &p) {
     // ...

@@ -682,7 +682,7 @@ g++ main.cpp flight.cpp -o main && ./main
 ---
 
 ## **Latihan**
-1. Tambahkan fitur untuk menghapus data jadwal menggunakan prosedur `deleteFirstJ` yang sudah dideklarasikan sebelumnya, namun belum diimplementasikan. Prosedur ini digunakan untuk menghapus jadwal penerbangan pertama dalam list. Setelah itu, tampilkan seluruh isi list `jadwal penerbangan` dan `data penumpang` untuk mengetahui dampaknya.
+Tambahkan fitur untuk menghapus data jadwal menggunakan prosedur `deleteFirstJ` yang sudah dideklarasikan sebelumnya, namun belum diimplementasikan. Prosedur ini digunakan untuk menghapus jadwal penerbangan pertama dalam list. Setelah itu, tampilkan seluruh isi list `jadwal penerbangan` dan `data penumpang` untuk mengetahui dampaknya.
 ```cpp
 void deleteFirstJ(listJadwal &LJ, adr_jadwalP &p) {
     // ...

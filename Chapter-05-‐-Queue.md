@@ -1,4 +1,4 @@
-# Implementasiu Queue dalam C++
+# Implementasi Queue dalam C++
 
 ## Pengantar
 **Queue** adalah struktur data yang menerapkan prinsip *First In, First Out* (FIFO). Ini berarti elemen yang pertama kali dimasukkan ke dalam queue adalah yang pertama kali diakses atau dikeluarkan. Queue digunakan dalam berbagai aplikasi, misalnya dalam sistem antrian pelanggan, pengelolaan proses dalam sistem operasi, dan sebagainya.

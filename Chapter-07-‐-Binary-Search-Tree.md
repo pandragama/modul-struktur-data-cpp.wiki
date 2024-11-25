@@ -2,7 +2,7 @@
 
 ## Pendahuluan: Konsep Dasar Tree
 
-Tree adalah salah satu struktur data non-linear yang terdiri dari elemen-elemen yang disebut *node*. Tree memiliki hubungan hierarki, di mana satu node bisa memiliki anak (*child*), dan setiap node (kecuali akar) memiliki satu induk (*parent*). Node paling atas disebut sebagai *root*, dan node tanpa anak disebut *leaf*.
+Tree adalah salah satu struktur data non-linear yang terdiri dari elemen-elemen yang disebut *node*. Tree memiliki hubungan hierarki, di mana satu node bisa memiliki anak (*child*), dan setiap node (kecuali *root*) memiliki satu induk (*parent*). Node paling atas disebut sebagai *root*, dan node tanpa anak disebut *leaf*.
 
 ### Terminologi Penting dalam Tree:
 <img src="https://github.com/pandragama/modul-struktur-data-cpp/blob/main/images/ilustrasi-binary-search-tree-0.jpg?raw=true" width="800">

@@ -8,6 +8,7 @@ Tree adalah salah satu struktur data non-linear yang terdiri dari elemen-elemen 
 1. **Root**: Node pertama dalam tree.
 2. **Parent**: Node yang memiliki cabang ke node lain.
 3. **Child**: Node yang merupakan keturunan langsung dari parent.
+4. **Sibling**: Node-node yang berada pada level/kedalaman yang sama dan memiliki parent yang identik.
 4. **Leaf**: Node tanpa anak.
 5. **Edge**: Hubungan antara dua node.
 6. **Subtree**: Bagian tree yang merupakan tree itu sendiri.

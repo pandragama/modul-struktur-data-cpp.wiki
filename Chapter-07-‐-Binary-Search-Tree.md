@@ -5,14 +5,17 @@
 Tree adalah salah satu struktur data non-linear yang terdiri dari elemen-elemen yang disebut *node*. Tree memiliki hubungan hierarki, di mana satu node bisa memiliki anak (*child*), dan setiap node (kecuali akar) memiliki satu induk (*parent*). Node paling atas disebut sebagai *root*, dan node tanpa anak disebut *leaf*.
 
 ### Terminologi Penting dalam Tree:
-1. **Root**: Node pertama dalam tree.
-2. **Parent**: Node yang memiliki cabang ke node lain.
-3. **Child**: Node yang merupakan keturunan langsung dari parent.
+<img src="https://github.com/pandragama/modul-struktur-data-cpp/blob/main/images/ilustrasi-binary-search-tree-0.jpg?raw=true" width="800">
+
+1. **Root**   : Node pertama dalam tree.
+2. **Parent** : Node yang memiliki cabang ke node lain.
+3. **Child**  : Node yang merupakan keturunan langsung dari parent.
 4. **Sibling**: Node-node yang berada pada level/kedalaman yang sama dan memiliki parent yang identik.
-4. **Leaf**: Node tanpa anak.
-5. **Edge**: Hubungan antara dua node.
-6. **Subtree**: Bagian tree yang merupakan tree itu sendiri.
-7. **Height**: Jumlah edge dari root ke leaf terjauh.
+5. **Leaf**   : Node tanpa anak.
+6. **Edge**   : Hubungan antara dua node.
+7. **Subtree**: Bagian tree yang merupakan tree itu sendiri.
+8. **Height** : Jumlah edge dari root ke leaf terjauh.
+9. **Key**    : Nilai unik yang digunakan untuk mengidentifikasi, membedakan, dan mengatur node dalam pohon data.
 
 ## Binary Search Tree (BST)
 

@@ -348,7 +348,7 @@ int countChild(adrNode root, infotype n) {
 
 #### **n. Menghitung Tinggi Pohon**
 ```cpp
-int heightTree(adrNode root) {
+int heightTree(adrNode n) {
     if (n == NULL || (n->left == NULL && n->right == NULL)) {
         return 0;
     } else {

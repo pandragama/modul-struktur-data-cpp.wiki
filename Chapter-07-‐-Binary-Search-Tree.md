@@ -227,12 +227,10 @@ void insertNode(adrNode &root, adrNode p) {
 Fungsi untuk menampilkan semua descendant dari sebuah node:
 ```cpp
 void printDescendant(adrNode root, infotype x) {
-    adrNode target = findNode(root, x);
-    if (target != NULL) {
-        printf("Descendants of %d: ", x);
-        printInOrder(target);
-    } else {
-        printf("Node %d not found in the tree.", x);
+    adrNode p = findNode(root, x);
+    if (p != NULL) {
+        printPreOrder(p->left);
+        printPreOrder(p->right);
     }
 }
 ```
@@ -243,11 +241,11 @@ void printMostLeftNode(adrNode root) {
     if (root == NULL) {
         printf("Tree is empty.");
     } else {
-        adrNode current = root;
-        while (current->left != NULL) {
-            current = current->left;
-        }
-        printf("Most left node: %d", current->info);
+        if (root->left == NULL) {
+            printf("%d ", root->info);
+        } else {
+            printMostLeftNode(root->left);
+        }    
     }
 }
 ```
@@ -258,11 +256,11 @@ void printMostRightNode(adrNode root) {
     if (root == NULL) {
         printf("Tree is empty.");
     } else {
-        adrNode current = root;
-        while (current->right != NULL) {
-            current = current->right;
+        if (root->right == NULL) {
+            printf("%d ", root->info);
+        } else {
+            printMostRightNode(root->right);
         }
-        printf("Most right node: %d", current->info);
     }
 }
 ```
@@ -273,12 +271,13 @@ void printAncestor(adrNode root, infotype x) {
     if (root == NULL) {
         return;
     }
-    if (root->left != NULL && (root->left->info == x || findNode(root->left, x) != NULL)) {
+    if (root->info != x) {
+        if (x > root->info) {
+            printAncestor(root->right, x);
+        } else {
+            printAncestor(root->left, x);
+        }
         printf("%d ", root->info);
-        printAncestor(root->left, x);
-    } else if (root->right != NULL && (root->right->info == x || findNode(root->right, x) != NULL)) {
-        printf("%d ", root->info);
-        printAncestor(root->right, x);
     }
 }
 ```
@@ -325,34 +324,41 @@ int countInternalNode(adrNode root) {
     if (root == NULL || (root->left == NULL && root->right == NULL)) {
         return 0;
     } else {
-        return 1 + countInternalNode(root->left) + countInternalNode(root->right);
+        return countNode(root) - countLeaves(root) - 1;
     }
 }
 ```
 
 #### **m. Menghitung Jumlah Anak Node Tertentu**
 ```cpp
-int countChild(adrNode root, infotype x) {
-    adrNode target = findNode(root, x);
-    if (target == NULL) {
-        return 0;
+int countChild(adrNode root, infotype n) {
+    adrNode p = findNode(root, n);
+    int child = 0;
+    if (p != NULL) {
+        if (p->left != NULL) {
+            child++;
+        }
+        if (p->right != NULL) {
+            child++;
+        }
     }
-    int count = 0;
-    if (target->left != NULL) count++;
-    if (target->right != NULL) count++;
-    return count;
+    return child;
 }
 ```
 
 #### **n. Menghitung Tinggi Pohon**
 ```cpp
 int heightTree(adrNode root) {
-    if (root == NULL) {
+    if (n == NULL || (n->left == NULL && n->right == NULL)) {
         return 0;
     } else {
-        int leftHeight = heightTree(root->left);
-        int rightHeight = heightTree(root->right);
-        return 1 + (leftHeight > rightHeight ? leftHeight : rightHeight);
+        int left  = 1 + heightTree(n->left);
+        int right = 1 + heightTree(n->right);
+        if (left > right) {
+            return left;
+        } else {
+            return right;
+        }
     }
 }
 ```

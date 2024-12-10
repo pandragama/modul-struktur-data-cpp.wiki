@@ -26,7 +26,7 @@
 
 - Diagram tersebut merupakan representasi dari graph tidak berarah dan tidak berbobot.
 - Dalam daftar simpul, setiap node mewakili suatu simpul.
-- Dalam daftar ketetanggan, setiap node menyimpan informasi garis yang menghubungkan dua simpul (mewakili suatu sisi/edge).
+- Dalam daftar sisi, setiap node menyimpan informasi garis yang menghubungkan dua simpul (mewakili suatu sisi/edge).
 - Karena graph tidak berarah, maka arah sisi tidak perlu didefinisikan (arah panah hanya untuk menunjukkan aliran traversal).
 - Karena graph tidak berbobot, maka tidak ada nilai yang dikaitkan dengan setiap sisi.
 - Diagram tersebut menunjukkan bahwa graph tidak berarah dan tidak berbobot memiliki banyak kemungkinan traversal.

@@ -24,7 +24,7 @@ struct lagu {
     string artis;  // Nama artis
     string judul;  // Judul lagu
     string genre;  // Genre musik
-    int playtime;  // Durasi lagu (dalam detik)
+    int playtime;  // Sudah berapa kali musik diputar
 };
 
 typedef struct lagu infotype;
